@@ -1,7 +1,6 @@
-# Hi there, I'm being justice 👋
+# Hi there, I'm being justice
 
-> Multidisciplinary builder | Pixel-perfectionista  
-> *The Web is an amazing platform. Always learning.* 🤟
+Full-Stack Developer from Bangladesh, building web applications with PHP and MySQL and mobile apps with Flutter.
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=500&color=7C3AED&center=true&vCenter=true&width=550&lines=Full+Stack+Developer;Flutter+Developer;Android+Developer;Always+Learning+Something+New" alt="Typing SVG" />
@@ -9,7 +8,7 @@
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Programming Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
@@ -29,28 +28,20 @@
 
 ---
 
-## 🛠️ Tools & Software
+## Tools & Software
 
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=white&style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=Linux&logoColor=black&style=flat-square)
 
 ---
 
-## ✨ About Me
+## About Me
 
-- 👨‍💻 Full-Stack & Flutter Developer — I build web apps and mobile apps
-- 💜 Favorite language: **PHP**
-- ⚡ Favorite technology: **Flutter**
-- 🌱 Always learning something new
-- 🎯 Interests: traveling ✈️ • working late nights 🌙
-- 📍 Based in Bangladesh
-
----
-
-## 🔗 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=flat-square)](#)
-[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white&style=flat-square)](#)
+- Favorite language: PHP
+- Favorite technology: Flutter
+- Always learning something new
+- Interests: traveling and working late nights
+- Based in Bangladesh
 
 ---
 
