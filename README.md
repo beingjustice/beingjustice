@@ -1,4 +1,4 @@
-# Hi there, I'm being justice
+# Hi there, I'm Being Justice
 
 Full-Stack Developer from Bangladesh, building web applications with PHP and MySQL and mobile apps with Flutter.
 
