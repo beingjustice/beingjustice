@@ -40,7 +40,7 @@
 
 - 👨‍💻 Full-Stack & Flutter Developer — I build web apps and mobile apps
 - 💜 Favorite language: **PHP**
-- ⚡ Favorite technology: **WebGPU**
+- ⚡ Favorite technology: **Flutter**
 - 🌱 Always learning something new
 - 🎯 Interests: traveling ✈️ • working late nights 🌙
 - 📍 Based in Bangladesh
