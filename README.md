@@ -37,9 +37,10 @@ Full-Stack Developer from Bangladesh, building web applications with PHP and MyS
 
 ## About Me
 
+I'm a Full-Stack Developer from Bangladesh. I build web applications with PHP and MySQL, and mobile apps with Flutter and Dart. I like clean, practical products that solve real problems, and I'm always learning something new.
+
 - Favorite language: PHP
 - Favorite technology: Flutter
-- Always learning something new
 - Interests: traveling and working late nights
 - Based in Bangladesh
 
